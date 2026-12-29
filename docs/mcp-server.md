@@ -8,13 +8,14 @@ Connect an AI assistant to Radarward so it can read the state of your sites and,
 | **Transport** | Streamable HTTP (POST), stateless |
 | **Authentication** | `Authorization: Bearer YOUR_KEY` |
 | **Access** | Read only, or read and write, chosen for each key |
+| **Availability** | Free on every plan. Write access available on request |
 
-MCP is an advanced feature, available on request. If your account does not have it yet, the server answers `403 feature_locked`; open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
+MCP and the read API are free on every plan. Write access is available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
 
 ## Create a key
 
 1. [Log in](https://radarward.com/login) and open the Integrations page. You need to be an account owner or admin.
-2. Create an API key. Start with read-only access.
+2. Create an API key. Start with read-only access. A read and write key needs write access on your account, which is available on request.
 3. Copy it right away. It is shown only once.
 
 ## Claude Code

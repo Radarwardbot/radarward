@@ -61,7 +61,7 @@ The first scan then starts on its own. See [Getting started](docs/getting-starte
 | :---: | :---: | :---: | :---: | :---: |
 | 1 | 500 pages per week | Every 5 minutes | 3 questions per month | 30 days |
 
-Advanced features are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
+MCP and the read API are free on every plan. Write access and other advanced features are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
 
 ### 2. Check any site from your terminal
 
@@ -98,7 +98,7 @@ claude mcp add --transport http radarward https://radarward.com/api/mcp --header
 
 Then ask: *"What should I fix first on example.com, and how?"*
 
-Setup for Cursor, Claude Desktop and Codex is in [MCP server](docs/mcp-server.md). MCP is an advanced feature, available on request through [support](SUPPORT.md).
+Setup for Cursor, Claude Desktop and Codex is in [MCP server](docs/mcp-server.md). MCP is free on every plan. Write access is available on request through [support](SUPPORT.md).
 
 ### 5. Get alerts in Telegram
 
