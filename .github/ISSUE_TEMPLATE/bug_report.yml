@@ -1,0 +1,60 @@
+name: Bug report
+description: Something in Radarward or its documentation does not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Do not include API keys, passwords, email addresses or domains you want to keep private.
+        For vulnerabilities, follow the [security policy](https://github.com/Radarwardbot/radarward/blob/main/SECURITY.md).
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where is the problem?
+      options:
+        - Website or free tools
+        - Dashboard
+        - Scan results or health score
+        - Uptime monitoring
+        - Email or Telegram alerts
+        - MCP server or API
+        - Documentation
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When did it happen?
+      description: Date, time and time zone help us find it.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Environment and screenshots
+      description: Browser or MCP client and version. Hide private data in screenshots.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched the existing issues.
+          required: true
+        - label: I removed keys and private data.
+          required: true

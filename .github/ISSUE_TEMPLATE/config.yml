@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Account or site support
+    url: https://radarward.com/contact
+    about: Get private help with your account, verification or alerts.
+  - name: Report a vulnerability
+    url: https://github.com/Radarwardbot/radarward/blob/main/SECURITY.md
+    about: Please report security problems by email, not in a public issue.
+  - name: CLI and GitHub Action
+    url: https://github.com/Radarwardbot/radarward-check/issues
+    about: Issues with radarward-check belong in its own repository.
