@@ -27,14 +27,18 @@
 
 # Radarward
 
-[Radarward](https://radarward.com) is a 24/7 AI agent for your website. The agent, **Radarwardbot**, monitors technical SEO, security, uptime, speed and AI visibility, then shows you what broke, the evidence and how to fix it.
+**Monitor. Protect. Grow.** Your 24/7 AI agent for SEO, uptime and security.
+
+[Radarward](https://radarward.com) is a free AI website monitoring agent. The agent, **Radarwardbot**, watches technical SEO, security, uptime, speed and AI visibility, then shows you what broke, the evidence and how to fix it.
 
 - [x] **Uptime.** Checks around the clock and confirms an outage before alerting you
 - [x] **Technical SEO.** Indexing blocks, titles, broken links, redirects, sitemap and robots.txt changes
 - [x] **Security.** HTTPS, certificate expiry, security headers and cookies, checked passively
 - [x] **Speed.** Mobile performance of your home page, measured with Google PageSpeed
 - [x] **AI visibility.** Whether AI crawlers can read your site, and whether AI answers mention your brand
-- [x] **Alerts.** Email and Telegram
+- [x] **Google Search Console.** Clicks, impressions, top queries and sudden drops, with your permission
+- [x] **Public status page.** An optional page with your uptime history and outages
+- [x] **Alerts.** Email, and Telegram on request
 - [x] **MCP server.** Work with your monitoring data from Claude, Cursor and other AI assistants
 - [x] **Dashboard.** One health score and a prioritized list of issues
 
@@ -55,13 +59,13 @@
 
 The first scan then starts on its own. See [Getting started](docs/getting-started.md).
 
-**The free plan includes:**
+**The free plan has no end date and needs no card. It includes:**
 
 | Sites | Crawl | Uptime check | AI visibility | History |
 | :---: | :---: | :---: | :---: | :---: |
 | 1 | 500 pages per week | Every 5 minutes | 3 questions per month | 30 days |
 
-MCP and the read API are free on every plan. Write access and other advanced features are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
+MCP, the read API, Google Search Console data and a public status page are free on every plan. Write access and other advanced features are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
 
 ### 2. Check any site from your terminal
 
@@ -192,6 +196,8 @@ More on crawl limits, safety and data in [Architecture](docs/architecture.md).
 | [radarward-skills](https://github.com/Radarwardbot/radarward-skills) | Website check skill for Claude Code, Cursor and Codex |
 | [radarward-examples](https://github.com/Radarwardbot/radarward-examples) | curl, Node.js, Python and GitHub Actions examples for the free check API |
 | [awesome-website-monitoring](https://github.com/Radarwardbot/awesome-website-monitoring) | Curated tools for uptime, technical SEO, security and AI search |
+
+The [AI Visibility Index](https://radarward.com/live-tracking#ai-index) is a public weekly ranking of the brands AI recommends in B2B SaaS, technology, gaming, health and finance.
 
 There are also [free web tools](https://radarward.com/tools) that need no account, including an [AI bot access test](https://radarward.com/tools/ai-bot-test) and an [llms.txt generator](https://radarward.com/tools/llms-txt-generator).
 

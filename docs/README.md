@@ -1,5 +1,7 @@
 # Radarward documentation
 
+**Monitor. Protect. Grow.** Your 24/7 AI agent for SEO, uptime and security.
+
 - [Getting started](getting-started.md): account, verification and your first scan
 - [MCP server](mcp-server.md): connect Claude, Cursor and Codex
 - [CLI and GitHub Action](cli-and-github-action.md): one-time checks in a terminal or CI

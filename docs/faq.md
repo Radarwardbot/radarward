@@ -2,7 +2,7 @@
 
 ### Is Radarward free?
 
-Yes. The free plan covers 1 site, a crawl of up to 500 pages per week, an uptime check every 5 minutes, 3 AI visibility questions per month and 30 days of history. MCP and the read API are free on every plan. Write access and other advanced features are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
+Yes. The free plan covers 1 site, a crawl of up to 500 pages per week, an uptime check every 5 minutes, 3 AI visibility questions per month and 30 days of history. It has no end date and needs no card. MCP, the read API, Google Search Console data and a public status page are free on every plan. Write access and other advanced features are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
 
 ### Is Radarward open source?
 

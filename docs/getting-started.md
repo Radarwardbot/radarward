@@ -48,7 +48,7 @@ Manual scans are limited to 1 per hour and 5 per day for each site.
 | AI visibility | 3 questions per month |
 | History | 30 days |
 
-MCP and the read API are free on every plan. Write access and other advanced features are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
+MCP, the read API, Google Search Console data and a public status page are free on every plan. Write access and other advanced features are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
 
 ## Next
 

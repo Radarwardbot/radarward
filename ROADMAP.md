@@ -8,6 +8,9 @@ What we have shipped and what we plan next. Planned items have no dates and may 
 - [x] Technical SEO, security and speed checks
 - [x] AI crawler access and llms.txt checks
 - [x] Brand visibility in AI answers
+- [x] AI Visibility Index: a public weekly ranking of the brands AI recommends
+- [x] Google Search Console data
+- [x] Public status page
 - [x] Email and Telegram alerts
 - [x] MCP server with read and write tools
 - [x] `radarward-check` CLI and GitHub Action

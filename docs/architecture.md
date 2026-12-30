@@ -57,7 +57,7 @@ MCP and the read API are free on every plan. Write access and Telegram are avail
 ## Your data
 
 - What Radarward collects and how it is handled is described in the [privacy policy](https://radarward.com/legal/privacy-policy).
-- On the free plan, scan and uptime history is kept for 30 days.
+- On the free plan, the dashboard shows the last 30 days of scan and uptime history.
 - Only a hash of your API key is stored.
 - Nothing changes on your site without your approval.
 
