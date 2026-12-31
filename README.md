@@ -35,10 +35,14 @@
 - [x] **Technical SEO.** Indexing blocks, titles, broken links, redirects, sitemap and robots.txt changes
 - [x] **Security.** HTTPS, certificate expiry, security headers and cookies, checked passively
 - [x] **Speed.** Mobile performance of your home page, measured with Google PageSpeed
-- [x] **AI visibility.** Whether AI crawlers can read your site, and whether AI answers mention your brand
+- [x] **AI visibility.** Whether AI crawlers can read your site, whether AI answers mention your brand, and an alert when it drops out
 - [x] **Google Search Console.** Clicks, impressions, top queries and sudden drops, with your permission
+- [x] **Keywords.** Average Google position over time for the searches you follow, from your own Search Console data
+- [x] **Competitors.** Your site next to others on technical SEO, response time, uptime and AI answers
+- [x] **Change timeline.** Page changes, issues, fixes and outages in one list
+- [x] **WordPress.** Updates and suspicious files, with fixes you approve one by one. Pro and above
 - [x] **Public status page.** An optional page with your uptime history and outages
-- [x] **Alerts.** Email, and Telegram on request
+- [x] **Alerts.** Email on every plan. Telegram and webhooks on Pro and above
 - [x] **MCP server.** Work with your monitoring data from Claude, Cursor and other AI assistants
 - [x] **Dashboard.** One health score and a prioritized list of issues
 
@@ -61,11 +65,11 @@ The first scan then starts on its own. See [Getting started](docs/getting-starte
 
 **The free plan has no end date and needs no card. It includes:**
 
-| Sites | Crawl | Uptime check | AI visibility | History |
-| :---: | :---: | :---: | :---: | :---: |
-| 1 | 500 pages per week | Every 5 minutes | 3 questions per month | 30 days |
+| Sites | Crawl | Uptime check | AI visibility | Keywords | Competitors | History |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | 500 pages per week | Every 5 minutes | 3 questions per month | 10 | 1 | 30 days |
 
-MCP, the read API, Google Search Console data and a public status page are free on every plan. Write access and other advanced features are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
+MCP, the read API, Google Search Console data and a public status page are free on every plan. Telegram and webhook alerts and write access over MCP and the API are included on Pro and above. Bigger plans are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
 
 ### 2. Check any site from your terminal
 
@@ -102,11 +106,11 @@ claude mcp add --transport http radarward https://radarward.com/api/mcp --header
 
 Then ask: *"What should I fix first on example.com, and how?"*
 
-Setup for Cursor, Claude Desktop and Codex is in [MCP server](docs/mcp-server.md). MCP is free on every plan. Write access is available on request through [support](SUPPORT.md).
+Setup for Cursor, Claude Desktop and Codex is in [MCP server](docs/mcp-server.md). Reading over MCP is free on every plan. Write access is included on Pro and above.
 
 ### 5. Get alerts in Telegram
 
-Add the Radarward bot to your Telegram group, connect the group in your dashboard and choose which events it receives. See [Alerts](docs/alerts.md). Telegram is an advanced feature, available on request through [support](SUPPORT.md).
+Add the Radarward bot to your Telegram group, connect the group in your dashboard and choose which events it receives. See [Alerts](docs/alerts.md). Telegram is included on Pro and above.
 
 ## Features
 
@@ -152,7 +156,7 @@ See [everything Radarwardbot checks](https://radarward.com/features) and a [samp
 3. **Check.** Rules run on what it found. Pages with the same problem are grouped into one issue.
 4. **Prioritize.** Issues are ranked by severity and reach and summed up in a health score from 0 to 100.
 5. **Alert.** Critical issues and outages are sent right away. The rest waits for a summary.
-6. **Fix and recheck.** You apply the fix and scan again. If the problem is gone, the issue closes.
+6. **Fix and recheck.** You apply the fix and scan again, by hand once a day per site or on the next scheduled scan. If the problem is gone, the issue closes.
 
 ## Architecture
 
@@ -169,7 +173,7 @@ flowchart LR
         bot --> rules --> score
     end
     dash["Dashboard"]
-    alerts["Email and Telegram"]
+    alerts["Email, Telegram<br/>and webhooks"]
     mcp["MCP server"]
     ai["Claude, Cursor and<br/>other assistants"]
 
