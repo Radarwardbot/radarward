@@ -13,7 +13,7 @@ What we have shipped and what we plan next. Planned items have no dates and may 
 - [x] Public status page
 - [x] Email and Telegram alerts
 - [x] MCP server with read and write tools
-- [x] `radarward-check` CLI and GitHub Action
+- [x] Command-line tool ([radarward-cli](https://github.com/Radarwardbot/radarward-cli)) and GitHub Action ([radarward-action](https://github.com/Radarwardbot/radarward-action))
 - [x] Free web tools and live tracking page
 
 Dated release notes are in the [changelog](https://radarward.com/changelog).
@@ -26,7 +26,7 @@ Dated release notes are in the [changelog](https://radarward.com/changelog).
 
 ## Under consideration
 
-- [ ] Publishing `radarward-check` to the npm registry, so that it runs without the GitHub address
+- [ ] Publishing the command-line tool to the npm registry, so that it runs without the GitHub address
 
 ## Have an idea?
 

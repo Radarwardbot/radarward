@@ -9,7 +9,8 @@ Thank you for helping. This repository holds the public documentation, roadmap a
 | Report a problem with the website, dashboard, alerts or MCP server | [Bug report](https://github.com/Radarwardbot/radarward/issues/new?template=bug_report.yml) |
 | Suggest a feature | [Feature request](https://github.com/Radarwardbot/radarward/issues/new?template=feature_request.yml) |
 | Fix or improve these docs | A pull request here |
-| Change the CLI or GitHub Action | [radarward-check](https://github.com/Radarwardbot/radarward-check) |
+| Change the CLI | [radarward-cli](https://github.com/Radarwardbot/radarward-cli) |
+| Change the GitHub Action | [radarward-action](https://github.com/Radarwardbot/radarward-action) |
 | Fix the MCP tool reference | [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp) |
 | Suggest a tool for the curated list | [awesome-website-monitoring](https://github.com/Radarwardbot/awesome-website-monitoring) |
 | Get help with your account or site | [Support](SUPPORT.md) |

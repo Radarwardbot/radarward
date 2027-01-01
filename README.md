@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://radarward.com/signup"><img src="https://img.shields.io/badge/Radarward-free-2563EB" alt="Radarward is free"></a>
   <a href="https://github.com/Radarwardbot/radarward-mcp"><img src="https://img.shields.io/badge/MCP-server-2563EB" alt="MCP server"></a>
-  <a href="https://github.com/Radarwardbot/radarward-check/actions/workflows/ci.yml"><img src="https://github.com/Radarwardbot/radarward-check/actions/workflows/ci.yml/badge.svg" alt="radarward-check CI status"></a>
+  <a href="https://github.com/Radarwardbot/radarward-cli/actions/workflows/ci.yml"><img src="https://github.com/Radarwardbot/radarward-cli/actions/workflows/ci.yml/badge.svg" alt="radarward-cli CI status"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/docs_license-MIT-09090B" alt="Documentation license: MIT"></a>
   <a href="https://x.com/radarwardbot"><img src="https://img.shields.io/badge/follow-%40radarwardbot-09090B?logo=x" alt="Follow @radarwardbot on X"></a>
 </p>
@@ -73,22 +73,22 @@ MCP, the read API, Google Search Console data and a public status page are free 
 
 ### 2. Check any site from your terminal
 
-[`radarward-check`](https://github.com/Radarwardbot/radarward-check) runs a one-time check with no account and no API key. You need Node.js 18 or newer and Git.
+[`radarward-cli`](https://github.com/Radarwardbot/radarward-cli) runs a one-time check with no account and no API key. You need Node.js 18 or newer and Git.
 
 ```bash
-npx github:Radarwardbot/radarward-check example.com
+npx github:Radarwardbot/radarward-cli check example.com
 ```
 
 With npm 12 or newer, allow the Git package for this one command:
 
 ```bash
-npx --allow-git=root github:Radarwardbot/radarward-check example.com
+npx --allow-git=root github:Radarwardbot/radarward-cli check example.com
 ```
 
 ### 3. Add it to GitHub Actions
 
 ```yaml
-- uses: Radarwardbot/radarward-check@v1
+- uses: Radarwardbot/radarward-action@v1
   with:
     url: example.com
     fail-on: fail
@@ -195,7 +195,8 @@ More on crawl limits, safety and data in [Architecture](docs/architecture.md).
 
 | Repository | What it is |
 | --- | --- |
-| [radarward-check](https://github.com/Radarwardbot/radarward-check) | Open-source CLI and GitHub Action for a one-time website check |
+| [radarward-cli](https://github.com/Radarwardbot/radarward-cli) | Open-source command-line tool for a one-time website check |
+| [radarward-action](https://github.com/Radarwardbot/radarward-action) | GitHub Action that runs the same check after each deploy |
 | [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp) | Tool reference and client templates for the hosted MCP server |
 | [radarward-skills](https://github.com/Radarwardbot/radarward-skills) | Website check skill for Claude Code, Cursor and Codex |
 | [radarward-examples](https://github.com/Radarwardbot/radarward-examples) | curl, Node.js, Python and GitHub Actions examples for the free check API |

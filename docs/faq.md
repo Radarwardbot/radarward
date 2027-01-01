@@ -6,11 +6,11 @@ Yes. The free plan covers 1 site, a crawl of up to 500 pages per week, an uptime
 
 ### Is Radarward open source?
 
-The hosted service is not. [radarward-check](https://github.com/Radarwardbot/radarward-check), [radarward-skills](https://github.com/Radarwardbot/radarward-skills) and [radarward-examples](https://github.com/Radarwardbot/radarward-examples) are open source under the MIT License.
+The hosted service is not. [radarward-cli](https://github.com/Radarwardbot/radarward-cli), [radarward-action](https://github.com/Radarwardbot/radarward-action), [radarward-skills](https://github.com/Radarwardbot/radarward-skills) and [radarward-examples](https://github.com/Radarwardbot/radarward-examples) are open source under the MIT License.
 
 ### Can I host it myself?
 
-No. If you want something that runs entirely on your side, use `radarward-check`, or see the self-hosted tools in [awesome-website-monitoring](https://github.com/Radarwardbot/awesome-website-monitoring).
+No. If you want something that runs entirely on your side, use [radarward-cli](https://github.com/Radarwardbot/radarward-cli), or see the self-hosted tools in [awesome-website-monitoring](https://github.com/Radarwardbot/awesome-website-monitoring).
 
 ### What is the difference between Radarward and Radarwardbot?
 

@@ -6,6 +6,9 @@ contact_links:
   - name: Report a vulnerability
     url: https://github.com/Radarwardbot/radarward/blob/main/SECURITY.md
     about: Please report security problems by email, not in a public issue.
-  - name: CLI and GitHub Action
-    url: https://github.com/Radarwardbot/radarward-check/issues
-    about: Issues with radarward-check belong in its own repository.
+  - name: Command-line tool
+    url: https://github.com/Radarwardbot/radarward-cli/issues
+    about: Issues with radarward-cli belong in its own repository.
+  - name: GitHub Action
+    url: https://github.com/Radarwardbot/radarward-action/issues
+    about: Issues with radarward-action belong in its own repository.
