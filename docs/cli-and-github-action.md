@@ -28,7 +28,7 @@ npx --allow-git=root github:Radarwardbot/radarward-cli check example.com
 
 ## GitHub Action
 
-[`radarward-action`](https://github.com/Radarwardbot/radarward-action) runs the same check in a workflow. Save this as `.github/workflows/site-check.yml` and change the address:
+[`radarward-action`](https://github.com/Radarwardbot/radarward-action) runs the same check in a workflow. It is on GitHub Marketplace as [Radarward Site Check](https://github.com/marketplace/actions/radarward-site-check). Save this as `.github/workflows/site-check.yml` and change the address:
 
 ```yaml
 name: Website check

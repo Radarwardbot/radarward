@@ -11,6 +11,7 @@
 
 Elsewhere:
 
+- [Get started in 2 minutes](https://radarward.com/api-docs#quickstart)
 - [REST API and MCP endpoint](https://radarward.com/api-docs)
 - [MCP tool reference](https://github.com/Radarwardbot/radarward-mcp#tools)
 - [Guides on SEO, security, speed and AI search](https://radarward.com/blog)

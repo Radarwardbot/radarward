@@ -25,9 +25,9 @@ Leave out passwords, API keys and other people's data.
 - Do not run denial-of-service tests, spam or social engineering.
 - Give us a reasonable chance to fix the problem before you publish it.
 
-## If an API key leaks
+## If an API key leaks or you no longer trust an app
 
-Revoke it on the Integrations page of your dashboard and create a new one. A revoked key stops working immediately.
+Revoke it on the Integrations page of your dashboard and create a new one. Apps connected with a sign-in are listed on the same page, where you can disconnect them. Revoked keys and disconnected apps stop working immediately.
 
 ## How we handle security
 

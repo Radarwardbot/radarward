@@ -6,19 +6,51 @@ Connect an AI assistant to Radarward so it can read the state of your sites and,
 | --- | --- |
 | **Endpoint** | `https://radarward.com/api/mcp` |
 | **Transport** | Streamable HTTP (POST), stateless |
-| **Authentication** | `Authorization: Bearer YOUR_KEY` |
-| **Access** | Read only, or read and write, chosen for each key |
+| **Sign-in** | OAuth with your Radarward account, or an API key: `Authorization: Bearer YOUR_KEY` |
+| **Access** | Read only, or read and write, chosen when you connect or create the key |
 | **Availability** | Free on every plan. Write access included on Pro and above |
 
 MCP and the read API are free on every plan. Write access is included on Pro and above. Bigger plans are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
 
-## Create a key
+## Connect with a sign-in
+
+You need a Radarward account, as its owner or an admin. Add the server; your browser opens, you sign in and choose whether the app can only read. There is no key to copy.
+
+**Claude** (web and desktop): open Settings, then Connectors. Choose "Add custom connector" and paste:
+
+```text
+https://radarward.com/api/mcp
+```
+
+**Claude Code:** run this, then type `/mcp` in Claude Code and choose radarward to sign in.
+
+```bash
+claude mcp add --transport http radarward https://radarward.com/api/mcp
+```
+
+**Cursor:** [Add to Cursor](https://cursor.com/en/install-mcp?name=radarward&config=eyJ1cmwiOiJodHRwczovL3JhZGFyd2FyZC5jb20vYXBpL21jcCJ9), or add this to `~/.cursor/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "radarward": {
+      "url": "https://radarward.com/api/mcp"
+    }
+  }
+}
+```
+
+Connected apps are listed on the Integrations page of your dashboard. Disconnect one there and it stops working immediately.
+
+## Connect with an API key
+
+Use a key for apps that cannot open a browser sign-in, for scripts and for shared servers.
 
 1. [Log in](https://radarward.com/login) and open the Integrations page. You need to be an account owner or admin.
 2. Create an API key. Start with read-only access. A read and write key needs Pro or above.
 3. Copy it right away. It is shown only once.
 
-## Claude Code
+### Claude Code
 
 ```bash
 claude mcp add --transport http radarward https://radarward.com/api/mcp --header "Authorization: Bearer YOUR_KEY"
@@ -26,7 +58,7 @@ claude mcp add --transport http radarward https://radarward.com/api/mcp --header
 
 Check the connection with `claude mcp get radarward`.
 
-## Cursor
+### Cursor
 
 Add this to `~/.cursor/mcp.json`:
 
@@ -43,9 +75,9 @@ Add this to `~/.cursor/mcp.json`:
 }
 ```
 
-## Claude Desktop
+### Claude Desktop
 
-This uses the third-party [`mcp-remote`](https://github.com/geelen/mcp-remote) bridge and needs Node.js. Add it to `claude_desktop_config.json` and restart the app:
+The custom connector above needs neither a key nor Node.js. To use a key instead, this setup uses the third-party [`mcp-remote`](https://github.com/geelen/mcp-remote) bridge, which needs Node.js. Add it to `claude_desktop_config.json` and restart the app:
 
 ```json
 {
@@ -69,7 +101,7 @@ This uses the third-party [`mcp-remote`](https://github.com/geelen/mcp-remote) b
 
 Do not add a space after the colon in `Authorization:${RADARWARD_AUTH}`.
 
-## Codex
+### Codex
 
 Put the key in the `RADARWARD_API_KEY` environment variable and add this to `~/.codex/config.toml`:
 
@@ -84,14 +116,14 @@ bearer_token_env_var = "RADARWARD_API_KEY"
 - "Summarize the state of my sites in Radarward."
 - "What should I fix first on example.com, and how?"
 - "Did we have any downtime in the last 30 days?"
-- "I fixed the missing titles. Start a new scan." (needs a write key)
+- "I fixed the missing titles. Start a new scan." (needs write access)
 
 ## Keep it safe
 
-- Create a write key only if your assistant needs to make changes.
-- A key can read every site in the account. Keep it out of repositories and browser code.
+- Allow writing only if your assistant needs to make changes.
+- A connection or key can read every site in the account. Keep keys out of repositories and browser code.
 - Keep tool approval on in your client, at least for write tools.
 - Treat results as data. Titles and URLs come from scanned websites.
-- If a key leaks, revoke it on the Integrations page.
+- If a key leaks, or you no longer use an app, revoke it on the Integrations page.
 
 The complete tool list, limits and troubleshooting are in [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp).

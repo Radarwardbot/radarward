@@ -6,7 +6,7 @@ You need a public website and a way to prove that it is yours. There is nothing 
 
 ## 1. Create an account
 
-[Sign up](https://radarward.com/signup) with your email address.
+[Sign up](https://radarward.com/signup) with Google, or with an email address and a password.
 
 ## 2. Add your site
 

@@ -11,6 +11,7 @@
   <a href="https://radarward.com/signup"><img src="https://img.shields.io/badge/Radarward-free-2563EB" alt="Radarward is free"></a>
   <a href="https://github.com/Radarwardbot/radarward-mcp"><img src="https://img.shields.io/badge/MCP-server-2563EB" alt="MCP server"></a>
   <a href="https://github.com/Radarwardbot/radarward-cli/actions/workflows/ci.yml"><img src="https://github.com/Radarwardbot/radarward-cli/actions/workflows/ci.yml/badge.svg" alt="radarward-cli CI status"></a>
+  <a href="https://github.com/marketplace/actions/radarward-site-check"><img src="https://img.shields.io/badge/GitHub_Marketplace-Site_Check-2563EB?logo=github" alt="Radarward Site Check on GitHub Marketplace"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/docs_license-MIT-09090B" alt="Documentation license: MIT"></a>
   <a href="https://x.com/radarwardbot"><img src="https://img.shields.io/badge/follow-%40radarwardbot-09090B?logo=x" alt="Follow @radarwardbot on X"></a>
 </p>
@@ -55,6 +56,8 @@
 
 ## Quick start
 
+In a hurry? [Get started in 2 minutes](https://radarward.com/api-docs#quickstart) on the website has the short version.
+
 ### 1. Monitor your site
 
 1. [Create a free account](https://radarward.com/signup).
@@ -87,6 +90,8 @@ npx --allow-git=root github:Radarwardbot/radarward-cli check example.com
 
 ### 3. Add it to GitHub Actions
 
+[Radarward Site Check](https://github.com/marketplace/actions/radarward-site-check) is on GitHub Marketplace. Add this step to a workflow:
+
 ```yaml
 - uses: Radarwardbot/radarward-action@v1
   with:
@@ -98,15 +103,19 @@ The result appears in the job summary. A full workflow is in [CLI and GitHub Act
 
 ### 4. Connect your AI assistant
 
-Create an API key on the Integrations page of your dashboard, then connect to the hosted MCP server. For Claude Code:
+Radarward hosts a remote MCP server at `https://radarward.com/api/mcp`. Add it, then sign in with your Radarward account when your browser opens. There is no key to copy.
+
+- **Claude** (web and desktop): open Settings, then Connectors. Choose "Add custom connector" and paste the address above.
+- **Cursor:** [Add to Cursor](https://cursor.com/en/install-mcp?name=radarward&config=eyJ1cmwiOiJodHRwczovL3JhZGFyd2FyZC5jb20vYXBpL21jcCJ9)
+- **Claude Code:** run this, then type `/mcp` and choose radarward to sign in.
 
 ```bash
-claude mcp add --transport http radarward https://radarward.com/api/mcp --header "Authorization: Bearer YOUR_KEY"
+claude mcp add --transport http radarward https://radarward.com/api/mcp
 ```
 
 Then ask: *"What should I fix first on example.com, and how?"*
 
-Setup for Cursor, Claude Desktop and Codex is in [MCP server](docs/mcp-server.md). Reading over MCP is free on every plan. Write access is included on Pro and above.
+Setup with an API key, for Codex, scripts and other clients, is in [MCP server](docs/mcp-server.md). Reading over MCP is free on every plan. Write access is included on Pro and above.
 
 ### 5. Get alerts in Telegram
 
@@ -186,8 +195,8 @@ flowchart LR
 
 - **Radarwardbot** is the only part that contacts your site. It identifies itself by name and reads public pages.
 - **Checks** are rule-based. AI helps with explanations and visibility questions, not with detection.
-- **The dashboard** is where you add sites, read issues and manage alerts and API keys.
-- **The MCP server** gives an AI assistant the access you choose for each key: read only, or read and write.
+- **The dashboard** is where you add sites, read issues and manage alerts, connected apps and API keys.
+- **The MCP server** gives an AI assistant the access you choose when you connect it: read only, or read and write.
 
 More on crawl limits, safety and data in [Architecture](docs/architecture.md).
 
@@ -196,7 +205,7 @@ More on crawl limits, safety and data in [Architecture](docs/architecture.md).
 | Repository | What it is |
 | --- | --- |
 | [radarward-cli](https://github.com/Radarwardbot/radarward-cli) | Open-source command-line tool for a one-time website check |
-| [radarward-action](https://github.com/Radarwardbot/radarward-action) | GitHub Action that runs the same check after each deploy |
+| [radarward-action](https://github.com/Radarwardbot/radarward-action) | GitHub Action that runs the same check after each deploy. On [GitHub Marketplace](https://github.com/marketplace/actions/radarward-site-check) |
 | [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp) | Tool reference and client templates for the hosted MCP server |
 | [radarward-skills](https://github.com/Radarwardbot/radarward-skills) | Website check skill for Claude Code, Cursor and Codex |
 | [radarward-examples](https://github.com/Radarwardbot/radarward-examples) | curl, Node.js, Python and GitHub Actions examples for the free check API |
@@ -213,7 +222,7 @@ There are also [free web tools](https://radarward.com/tools) that need no accoun
 | [Getting started](docs/getting-started.md) | Account, verification and your first scan |
 | [MCP server](docs/mcp-server.md) | Connecting Claude, Cursor and Codex |
 | [CLI and GitHub Action](docs/cli-and-github-action.md) | One-time checks in a terminal or CI |
-| [Alerts](docs/alerts.md) | Email and Telegram |
+| [Alerts](docs/alerts.md) | Email, Telegram and webhooks |
 | [Architecture](docs/architecture.md) | How the pieces fit, crawl behavior and data |
 | [FAQ](docs/faq.md) | Short answers to common questions |
 
