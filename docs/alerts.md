@@ -10,7 +10,7 @@ Email works without setup and starts with the address on your account. In the da
 
 ## Telegram
 
-Telegram is an advanced feature, available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
+Telegram is included on Pro and above. To ask for a bigger plan, open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
 
 1. In the dashboard, open the Integrations page and find Telegram.
 2. Add the bot to your Telegram group.
@@ -18,5 +18,7 @@ Telegram is an advanced feature, available on request: open a ticket in the supp
 4. Choose which events go to the group.
 
 ## Other channels
+
+On Pro and above, signed webhooks can also send alerts to your own system.
 
 Slack, Microsoft Teams, SMS and voice calls are planned but not available yet. See the [roadmap](../ROADMAP.md) and the current [integrations](https://radarward.com/integrations).

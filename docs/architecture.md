@@ -48,11 +48,11 @@ Detection is rule-based. AI is used for tasks such as summaries and brand visibi
 | Interface | Use it for |
 | --- | --- |
 | [Dashboard](https://radarward.com/login) | Everything, including sites, alerts and API keys |
-| [Email and Telegram](alerts.md) | Hearing about problems |
+| [Email, Telegram and webhooks](alerts.md) | Hearing about problems |
 | [MCP server](mcp-server.md) | Working from an AI assistant |
 | [REST API](https://radarward.com/api-docs) | Working with your data from your own software |
 
-MCP and the read API are free on every plan. Write access and Telegram are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
+MCP and the read API are free on every plan. Write access over MCP and the API, Telegram and webhook alerts are included on Pro and above. Bigger plans are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
 
 ## Your data
 

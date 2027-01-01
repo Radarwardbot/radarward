@@ -36,7 +36,7 @@ The first scan starts on its own once your site is verified. You then see:
 
 Start with the issue at the top of the list. When it is fixed, start a scan from the dashboard. If the problem is gone, the issue closes.
 
-Manual scans are limited to 1 per hour and 5 per day for each site.
+You can start 1 manual scan a day for each site. Scheduled scans run on their own.
 
 ## What the free plan includes
 
@@ -46,9 +46,11 @@ Manual scans are limited to 1 per hour and 5 per day for each site.
 | Crawl | 500 pages per week |
 | Uptime check | Every 5 minutes |
 | AI visibility | 3 questions per month |
+| Keywords | 10 |
+| Competitors | 1 |
 | History | 30 days |
 
-MCP, the read API, Google Search Console data and a public status page are free on every plan. Write access and other advanced features are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
+MCP, the read API, Google Search Console data and a public status page are free on every plan. Telegram and webhook alerts and write access over MCP and the API are included on Pro and above. Bigger plans are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
 
 ## Next
 

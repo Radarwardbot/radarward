@@ -2,7 +2,7 @@
 
 ### Is Radarward free?
 
-Yes. The free plan covers 1 site, a crawl of up to 500 pages per week, an uptime check every 5 minutes, 3 AI visibility questions per month and 30 days of history. It has no end date and needs no card. MCP, the read API, Google Search Console data and a public status page are free on every plan. Write access and other advanced features are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
+Yes. The free plan covers 1 site, a crawl of up to 500 pages per week, an uptime check every 5 minutes, 3 AI visibility questions per month, 10 tracked keywords, comparison with 1 competitor and 30 days of history. It has no end date and needs no card. MCP, the read API, Google Search Console data and a public status page are free on every plan. Telegram and webhook alerts and write access over MCP and the API are included on Pro and above. Bigger plans are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
 
 ### Is Radarward open source?
 
@@ -30,7 +30,7 @@ Two things. First, whether AI crawlers such as GPTBot and ClaudeBot can read you
 
 ### Is it a keyword or backlink tool?
 
-No. It covers the technical side: SEO, security, uptime, speed and AI access.
+No. It covers the technical side: SEO, security, uptime, speed and AI access. It does follow your average Google position for the searches you choose, from your own Search Console data, but it does not research keywords or backlinks.
 
 ### How do I block Radarwardbot?
 

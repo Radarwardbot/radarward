@@ -5,7 +5,7 @@
 - [Getting started](getting-started.md): account, verification and your first scan
 - [MCP server](mcp-server.md): connect Claude, Cursor and Codex
 - [CLI and GitHub Action](cli-and-github-action.md): one-time checks in a terminal or CI
-- [Alerts](alerts.md): email and Telegram
+- [Alerts](alerts.md): email, Telegram and webhooks
 - [Architecture](architecture.md): how the pieces fit, crawl behavior and data
 - [FAQ](faq.md): short answers to common questions
 
