@@ -13,7 +13,7 @@ What we have shipped and what we plan next. Planned items have no dates and may 
 - [x] Public status page
 - [x] Email, Telegram and webhook alerts
 - [x] Remote MCP server with read and write tools, and sign-in without a key
-- [x] Command-line tool ([radarward-cli](https://github.com/Radarwardbot/radarward-cli)) and GitHub Action ([radarward-action](https://github.com/Radarwardbot/radarward-action))
+- [x] Command-line tool ([radarward-cli](https://github.com/Radarwardbot/radarward-cli), [`radarward`](https://www.npmjs.com/package/radarward) on npm) and GitHub Action ([radarward-action](https://github.com/Radarwardbot/radarward-action))
 - [x] Free web tools and live tracking page
 
 Dated release notes are in the [changelog](https://radarward.com/changelog).
@@ -23,7 +23,6 @@ Dated release notes are in the [changelog](https://radarward.com/changelog).
 - [ ] Alerts in a Slack channel
 - [ ] Alerts in a Microsoft Teams channel
 - [ ] SMS and voice calls for critical outages
-- [ ] Publishing the command-line tool to the npm registry, so that it runs without the GitHub address
 
 ## Have an idea?
 

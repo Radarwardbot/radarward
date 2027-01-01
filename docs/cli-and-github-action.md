@@ -6,17 +6,13 @@ It covers on-page SEO (title, meta description, h1, canonical), broken links, no
 
 ## Terminal
 
-You need Node.js 18 or newer and Git.
+You need Node.js 18 or newer.
 
 ```bash
-npx github:Radarwardbot/radarward-cli check example.com
+npx radarward example.com
 ```
 
-npm 12 and newer block packages from Git by default and stop with `EALLOWGIT`. Allow it for this one command:
-
-```bash
-npx --allow-git=root github:Radarwardbot/radarward-cli check example.com
-```
+To use it often, install it once with `npm i -g radarward`, then run `radarward example.com`. The package is [`radarward`](https://www.npmjs.com/package/radarward) on npm.
 
 | Option | Meaning |
 | --- | --- |

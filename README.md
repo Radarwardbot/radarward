@@ -76,17 +76,13 @@ MCP, the read API, Google Search Console data and a public status page are free 
 
 ### 2. Check any site from your terminal
 
-[`radarward-cli`](https://github.com/Radarwardbot/radarward-cli) runs a one-time check with no account and no API key. You need Node.js 18 or newer and Git.
+[`radarward-cli`](https://github.com/Radarwardbot/radarward-cli) runs a one-time check with no account and no API key. You need Node.js 18 or newer.
 
 ```bash
-npx github:Radarwardbot/radarward-cli check example.com
+npx radarward example.com
 ```
 
-With npm 12 or newer, allow the Git package for this one command:
-
-```bash
-npx --allow-git=root github:Radarwardbot/radarward-cli check example.com
-```
+To use it often, install it once with `npm i -g radarward`, then run `radarward example.com`.
 
 ### 3. Add it to GitHub Actions
 
